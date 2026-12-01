@@ -15,8 +15,8 @@ log() {
 
 # HWVOL: hardware/analog volume, 0..100, 100 = max. Main control.
 # VOLUME: software volume, 0..100. Keep it high; use HWVOL to lower level.
-HWVOL=55
-VOLUME=70
+HWVOL=30
+VOLUME=100
 
 SCRIPT_DIR=$(dirname "$0")
 
