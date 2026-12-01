@@ -30,7 +30,7 @@ Use the Bootlin mips32el glibc toolchain, release **2024.05-1**.
 ```
 wget https://toolchains.bootlin.com/downloads/releases/toolchains/mips32el/tarballs/mips32el--glibc--stable-2024.05-1.tar.xz
 tar -xf mips32el--glibc--stable-2024.05-1.tar.xz
-make TOOLCHAIN_DIR=../mips32el--glibc--stable-2024.05-1
+make TOOLCHAIN_DIR=./mips32el--glibc--stable-2024.05-1/
 ```
 
 The result is the same `badapple_r1` — a static MIPS32 binary, ~830 KB,
