@@ -1,5 +1,7 @@
 # Bad Apple for the HiBy R1
 
+Video: https://youtu.be/hDhHqV29q3o?si=C8X3hpejEqv1a2zQ
+
 Plays the Bad Apple video (or any clip packed with `pack.py`) with sound
 on the HiBy R1 (Ingenic X1600E, 480x800 display) running the
 [Bidhata Menu firmware](https://github.com/freakmonk/Hiby-r1-pro).
